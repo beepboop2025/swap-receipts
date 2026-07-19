@@ -2,7 +2,7 @@
 
 **Verifiable receipts and public transparency logs for cryptocurrency swap services.**
 
-Status: draft. The specification is being written in the open. A [Monero CCS proposal](https://github.com/beepboop2025/umbra-xmr-bridge/blob/main/docs/ccs-proposal-draft.md) to fund the work is in preparation.
+Status: draft. The specification is being written in the open.
 
 ## The problem
 
